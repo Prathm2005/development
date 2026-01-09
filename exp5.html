@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JavaScript Functions</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 20px;
+  }
+  .container {
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #007bff;
+  }
+  label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+  }
+  input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+  }
+  button {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+  }
+  button:hover {
+    background-color: #0056b3;
+  }
+  .result {
+    margin-top: 20px;
+    font-weight: bold;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <h2>String length and Reverse number</h2>
+  <label for="stringInput">Enter a String:</label>
+  <input type="text" id="stringInput" placeholder="Type a string here">
+  <button type="button" onclick="getStringLength()">Get String Length <i class="fas fa-text-width"></i></button>
+  <div id="stringResult" class="result"></div>
+
+  <label for="numberInput">Enter a Number:</label>
+  <input type="number" id="numberInput" placeholder="Type a number here">
+  <button type="button" onclick="reverseNumber()">Reverse Number <i class="fas fa-sort-numeric-down"></i></button>
+  <div id="numberResult" class="result"></div>
+</div>
+
+<script>
+  function getStringLength() {
+    const str = document.getElementById('stringInput').value;
+    const length = str.length;
+    document.getElementById('stringResult').innerHTML = "Length of the string: " + length;
+  }
+
+  function reverseNumber() {
+    const num = document.getElementById('numberInput').value;
+    const reversedNum = num.split('').reverse().join('');
+    document.getElementById('numberResult').innerHTML = "Reversed number: " + reversedNum;
+  }
+</script>
+</body>
+</html>

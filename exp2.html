@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beautiful Styled Webpage</title>
+  <style>
+    body {
+      background-color:aqua;
+      font-family: Arial, sans-serif;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #4682b4;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    main {
+      padding: 20px;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      color: #5f9ea0;
+      border-bottom: 2px solid #5f9ea0;
+      padding-bottom: 5px;
+      margin-bottom: 15px;
+    }
+
+    p {
+      margin: 20px 0;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    .highlight {
+      font-style: italic;
+      font-family: "Times New Roman", Times, serif;
+      text-decoration: underline;
+      color: #ff4500;
+    }
+
+    .custom-font {
+      font-family: "Courier New", Courier, monospace;
+      color: #2e8b57;
+    }
+
+    .top-button {
+      display: block;
+      text-align: center;
+      margin: 40px 0;
+      font-size: 16px;
+      text-decoration: none;
+      color: #4682b4;
+      background-color: #f0f8ff;
+      padding: 10px 20px;
+      border: 2px solid #4682b4;
+      border-radius: 5px;
+      cursor: pointer;
+      position:sticky;
+    }
+
+    .top-button:hover {
+      background-color: #4682b4;
+      color: white;
+    }
+
+    .image-link img {
+      display: block;
+      margin: 20px auto;
+      border: 2px solid #ccc;
+      border-radius: 10px;
+      max-width: 100%;
+      height: auto;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    footer {
+      background-color: #4682b4;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      position: fixed;
+      width: 100%;
+      bottom: 0;
+    }
+  </style>
+</head>
+
+<body>
+  <header id="top">
+    <h1>Welcome to My Beautiful Styled Webpage</h1>
+  </header>
+  <main>
+    <p>This is a paragraph with some <span class="highlight">important</span> information.</p>
+    <p>Here's another paragraph with a <span class="custom-font">different font</span> and color.</p>
+    <h2>Section Header</h2>
+    <p>Additional content goes here.</p>
+    <div class="image-link">
+      <a
+        href="https://www.bing.com/ck/a?!&&p=b838c8bff43291c0JmltdHM9MTcxNjMzNjAwMCZpZ3VpZD0zMThhNDc4OC1iOWEwLTZmMmYtMDczNC01N2VkYjgyYjZlNTgmaW5zaWQ9NTQ4Ng&ptn=3&ver=2&hsh=3&fclid=318a4788-b9a0-6f2f-0734-57edb82b6e58&psq=rohit+sharma&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUm9oaXRfU2hhcm1h&ntb=1">
+        <img src="https://www.mykhel.com/img/2020/11/rohit-sharma-century-1605271638.jpg" alt="Example Image">
+      </a>
+    </div>
+    <button onclick="scrollToTop()" class="top-button">Back to Top</button>
+  </main>
+  <footer>
+    &copy; 2024 My Beautiful Styled Webpage
+  </footer>
+  <script>
+    function scrollToTop() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  </script>
+</body>
+
+</html>
